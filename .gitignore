@@ -1,0 +1,15 @@
+# Virtual environment and caches
+.venv/
+__pycache__/
+*.pyc
+.cache/
+.huggingface/
+
+# Run artifacts and local data (exclude dataset images)
+artifacts/
+data/
+!data/.gitkeep
+
+# Editor/OS noise
+.DS_Store
+*.swp

@@ -1,0 +1,12 @@
+models:
+  medgemma_repo: "google/gemma-2b-it"
+  blip_repo: "Salesforce/blip-image-captioning-base"
+
+runtime:
+  load_4bit: false          # set true or export LOAD_4BIT=1
+  device: "cuda"            # or "cpu"
+  k_captions: 3             # use top-K captions if provided
+
+io:
+  out_dir: "artifacts/answer"
+  last_run: "artifacts/last_run.json"
